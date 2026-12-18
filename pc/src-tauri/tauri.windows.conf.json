@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "resources": [
+      "binaries/adb.exe",
+      "binaries/AdbWinApi.dll",
+      "binaries/AdbWinUsbApi.dll",
+      "resources/rokid-bridge.apk"
+    ],
+    "icon": [
+      "icons/icon-32.png",
+      "icons/icon-128.png",
+      "icons/icon-256.png",
+      "icons/icon.ico"
+    ]
+  }
+}

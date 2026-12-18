@@ -1,0 +1,7 @@
+node_modules/
+dist/
+pc/src-tauri/target/*
+*.log
+.DS_Store
+prompt
+android/build/*

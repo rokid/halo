@@ -1,0 +1,34 @@
+{
+  "id": "qoder",
+  "display_name": "Qoder CN 桌面应用",
+  "enabled": true,
+  "ui_agent": "qoder",
+  "input_mode": "key_events",
+  "launch": {
+    "app_path": "/Applications/Qoder CN.app",
+    "cdp_port": 9223,
+    "args": [
+      "--remote-debugging-port={port}"
+    ],
+    "target_url_contains": "qoder-cn-app://",
+    "process_marker": "Qoder CN.app/Contents/MacOS/Qoder CN",
+    "managed_launch": true
+  },
+  "selectors": {
+    "ready": "[role=\"textbox\"][contenteditable=\"true\"]",
+    "composer": "[role=\"textbox\"][contenteditable=\"true\"]",
+    "send_button": "button[aria-label=\"发送消息\"]",
+    "reply": "article[class*=\"response\"] .markdown-presentation",
+    "focus": "[role=\"textbox\"][contenteditable=\"true\"]",
+    "agent": "",
+    "completion_marker": "",
+    "placeholder_regex": "^(思考中|准备中|正在思考|处理中|工作中|生成中|加载中)$"
+  },
+  "poll": {
+    "interval_ms": 500,
+    "stable_ticks": 4,
+    "timeout_ms": 120000
+  },
+  "script": "agents/qoder.js",
+  "script_hash": "98545c16193adea1"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "workbuddy",
+  "display_name": "WorkBuddy 桌面应用",
+  "enabled": true,
+  "ui_agent": "workbuddy",
+  "input_mode": "key_events",
+  "launch": {
+    "app_path": "/Applications/WorkBuddy.app",
+    "cdp_port": 9224,
+    "args": [
+      "--remote-debugging-port={port}"
+    ],
+    "target_url_contains": "",
+    "process_marker": "",
+    "managed_launch": true
+  },
+  "selectors": {
+    "ready": "[role=\"textbox\"][contenteditable=\"true\"]",
+    "composer": "[role=\"textbox\"][contenteditable=\"true\"]",
+    "send_button": "",
+    "reply": "[data-markdown-content=\"true\"], .cr-markdown",
+    "focus": "[role=\"textbox\"][contenteditable=\"true\"]",
+    "agent": ".cr-agent",
+    "completion_marker": "",
+    "placeholder_regex": ""
+  },
+  "poll": {
+    "interval_ms": 500,
+    "stable_ticks": 4,
+    "timeout_ms": 120000
+  },
+  "script": "agents/workbuddy.js",
+  "script_hash": "f80b0adf0c28037a"
+}

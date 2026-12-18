@@ -1,0 +1,1 @@
+用 rokid-agent-adapter skill，给调试端口 {port} 的应用生成 Alien Remote Control 适配器 JS。

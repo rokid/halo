@@ -76,6 +76,21 @@ Download the installer for your platform from the repository's Releases:
 
 You can also clone the repository and [build it yourself](#build-from-source).
 
+### Rokid phone app
+
+The original companion phone app for the Rokid Alien speaker is the older Rokid / 若琪 speaker app (Android package `com.rokid.mobile`). It is used to register or sign in to a Rokid account and to bind / set up the speaker.
+
+The official download page currently supports Android only:
+
+- Download page: [https://s.rokidcdn.com/app/m_index.html](https://s.rokidcdn.com/app/m_index.html)
+- Direct APK: [https://s.rokidcdn.com/mobile-app/install_package/rokid.apk](https://s.rokidcdn.com/mobile-app/install_package/rokid.apk)
+
+The iOS listing is no longer available on the App Store. If WeChat or another in-app browser blocks the APK download, follow the official page and open it in the system browser.
+
+Rokid AI, Hi Rokid, Rokid AR, and other glasses companion apps are for different Rokid products. They are not the Alien speaker companion.
+
+The HALO desktop console can also sign in to a Rokid account with an SMS code and bind the speaker by showing a Wi-Fi QR code. The phone app is the original companion for account setup and speaker binding. If you can already log in and bind from the console, later HALO steps do not depend on the phone app.
+
 ### 2. Select a device
 
 Open the console, log in, and choose your speaker from the device list (or enter its IP manually).

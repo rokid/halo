@@ -76,6 +76,21 @@
 
 也可以直接克隆仓库自行[构建](#build-from-source)。
 
+### 若琪手机 App
+
+若琪外星人音箱的原配手机应用，是旧版「若琪」/ Rokid 音箱 App（Android 包名 `com.rokid.mobile`）。它用于注册或登录 Rokid 账号，以及绑定、配网音箱。
+
+官方下载页目前仅支持 Android：
+
+- 下载页：[https://s.rokidcdn.com/app/m_index.html](https://s.rokidcdn.com/app/m_index.html)
+- 直接下载 APK：[https://s.rokidcdn.com/mobile-app/install_package/rokid.apk](https://s.rokidcdn.com/mobile-app/install_package/rokid.apk)
+
+该 App 的 iOS 版本已无法从 App Store 下载。如果在微信或其他应用内浏览器中无法下载，请按官方页提示，改用系统浏览器打开后再下载。
+
+Rokid AI、Hi Rokid、Rokid AR 以及其它眼镜配套 App 面向 Rokid 眼镜等其他产品，不是若琪外星人的配套应用，请勿当作本音箱的手机端安装。
+
+HALO 桌面控制台也可以用短信验证码登录 Rokid 账号，并通过展示 Wi-Fi 二维码让音箱扫码绑定。手机 App 是原厂配套的账号与配网入口；若已能在控制台完成登录和绑定，后续 HALO 步骤不必再依赖手机 App。
+
 ### 2. 选择设备
 
 打开控制台，登录账号后从设备列表中选择你的音箱（也可手动填写音箱 IP）。

@@ -91,6 +91,16 @@ Rokid AI, Hi Rokid, Rokid AR, and other glasses companion apps are for different
 
 The HALO desktop console can also sign in to a Rokid account with an SMS code and bind the speaker by showing a Wi-Fi QR code. The phone app is the original companion for account setup and speaker binding. If you can already log in and bind from the console, later HALO steps do not depend on the phone app.
 
+### Sign in and set up by QR code
+
+Without installing the original phone app, scan the QR code below with your phone, or [open the HALO Wi-Fi setup page](https://basecloud.rokidcdn.com/basecloud/prod/alien_wifi_qr.html) directly:
+
+<p align="center">
+  <img alt="HALO Wi-Fi setup QR code" src="images/alien_wifi_qr.png" width="240">
+</p>
+
+The page supports signing in to a Rokid account with a phone number and SMS code. After signing in, it generates a Wi-Fi QR code for the speaker to scan and complete binding and setup. Once signed in, the later desktop steps no longer depend on the phone app.
+
 ### 2. Select a device
 
 Open the console, log in, and choose your speaker from the device list (or enter its IP manually).
@@ -234,7 +244,7 @@ Main message types:
 ├── skills/rokid-agent-adapter/  # downloadable Native Agent Skill
 ├── scripts/                     # one-click APK → copy → Tauri → DMG build
 ├── prompt                       # internal dev notes (not part of the build)
-├── images/                      # old R&D photos used in these READMEs
+├── images/                      # old R&D photos and the Wi-Fi setup QR code used in these READMEs
 ├── README.md                    # Chinese docs
 └── README.en.md                 # English docs
 ```

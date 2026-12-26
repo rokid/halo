@@ -91,6 +91,16 @@ Rokid AI、Hi Rokid、Rokid AR 以及其它眼镜配套 App 面向 Rokid 眼镜�
 
 HALO 桌面控制台也可以用短信验证码登录 Rokid 账号，并通过展示 Wi-Fi 二维码让音箱扫码绑定。手机 App 是原厂配套的账号与配网入口；若已能在控制台完成登录和绑定，后续 HALO 步骤不必再依赖手机 App。
 
+### 扫码登录与配网
+
+不安装原厂手机 App 时，可用手机扫描下方二维码，或[点此打开 HALO 音箱配网页面](https://basecloud.rokidcdn.com/basecloud/prod/alien_wifi_qr.html)：
+
+<p align="center">
+  <img alt="HALO 音箱配网二维码" src="images/alien_wifi_qr.png" width="240">
+</p>
+
+页面支持手机号 + 短信验证码登录 Rokid 账号，登录后生成 Wi-Fi 配网二维码，用音箱扫码即可完成绑定与联网；完成登录后，后续的桌面端步骤不再依赖手机 App。
+
 ### 2. 选择设备
 
 打开控制台，登录账号后从设备列表中选择你的音箱（也可手动填写音箱 IP）。
@@ -234,7 +244,7 @@ ws://<PC-IP>:18766/?sn=<设备SN>&account=<设备SN>
 ├── skills/rokid-agent-adapter/  # 可下载的 Native Agent Skill
 ├── scripts/                     # APK → 复制 → Tauri → DMG 一键构建脚本
 ├── prompt                       # 内部开发记录（不参与构建）
-├── images/                      # README 中的研发老照片
+├── images/                      # README 中的研发老照片与配网二维码
 └── README.md
 ```
 
